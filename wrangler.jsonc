@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // Static site (Next.js export in ./out) served by Cloudflare Workers.
+  "name": "shipping",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  },
+  // Subdomain on the bebou.app zone: Wrangler creates the DNS record and the certificate on deploy.
+  "routes": [
+    { "pattern": "shipping.bebou.app", "custom_domain": true }
+  ],
+  "observability": { "enabled": true }
+}

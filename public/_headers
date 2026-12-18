@@ -1,0 +1,13 @@
+/wasm/*
+  Content-Type: application/wasm
+  Cache-Control: public, max-age=3600
+
+/wasm/*.js
+  Content-Type: text/javascript; charset=utf-8
+
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

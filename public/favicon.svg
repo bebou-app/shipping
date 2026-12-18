@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Bebou Mailer</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EFE3FF"/>
+      <stop offset="1" stop-color="#FFC9DE"/>
+    </linearGradient>
+    <linearGradient id="film" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.6" stop-color="#F1ECF5"/>
+      <stop offset="1" stop-color="#DCD3E4"/>
+    </linearGradient>
+    <linearGradient id="tape" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFEB85"/>
+      <stop offset="0.55" stop-color="#FFD23F"/>
+      <stop offset="1" stop-color="#F7A21B"/>
+    </linearGradient>
+    <radialGradient id="blush">
+      <stop offset="0" stop-color="#FF6F9C" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#FF6F9C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="eye" cx="0.5" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#5A3418"/>
+      <stop offset="1" stop-color="#2A1608"/>
+    </radialGradient>
+    <clipPath id="bagclip"><rect x="80" y="150" width="352" height="262" rx="40"/></clipPath>
+  </defs>
+
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+
+  <!-- shadow -->
+  <ellipse cx="256" cy="438" rx="160" ry="20" fill="#B46AA0" opacity="0.2"/>
+
+  <g transform="rotate(-6 256 290)">
+    <!-- bag -->
+    <rect x="76" y="146" width="360" height="270" rx="44" fill="#8E7B9C"/>
+    <rect x="80" y="150" width="352" height="262" rx="40" fill="url(#film)"/>
+    <g clip-path="url(#bagclip)">
+      <!-- wrinkles and shine -->
+      <path d="M104 392 q30 -14 58 -4" fill="none" stroke="#CFC4D9" stroke-width="7" stroke-linecap="round"/>
+      <path d="M408 384 q-24 -16 -50 -10" fill="none" stroke="#CFC4D9" stroke-width="7" stroke-linecap="round"/>
+      <ellipse cx="150" cy="250" rx="22" ry="62" fill="#fff" opacity="0.7" transform="rotate(18 150 250)"/>
+      <!-- adhesive flap -->
+      <rect x="60" y="146" width="392" height="62" fill="url(#tape)"/>
+      <path d="M60 208 H452" stroke="#C47412" stroke-width="6"/>
+      <path d="M110 178 H402" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 22" opacity="0.8"/>
+    </g>
+
+    <!-- cheeks -->
+    <ellipse cx="148" cy="338" rx="44" ry="28" fill="url(#blush)"/>
+    <ellipse cx="364" cy="338" rx="44" ry="28" fill="url(#blush)"/>
+
+    <!-- eyes -->
+    <ellipse cx="202" cy="294" rx="30" ry="34" fill="url(#eye)"/>
+    <ellipse cx="310" cy="294" rx="30" ry="34" fill="url(#eye)"/>
+    <circle cx="191" cy="280" r="11" fill="#fff"/>
+    <circle cx="299" cy="280" r="11" fill="#fff"/>
+    <circle cx="214" cy="304" r="5" fill="#fff"/>
+    <circle cx="322" cy="304" r="5" fill="#fff"/>
+
+    <!-- mouth -->
+    <path d="M240 352 q8 -11 16 0 q8 -11 16 0" fill="none" stroke="#8A4B12" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

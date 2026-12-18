@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+.wrangler/
+.dev.vars
+*.tsbuildinfo
+next-env.d.ts
+
+# wasm-pack output (rebuilt by npm run build:wasm)
+public/wasm/
+sim/target/
+
+.DS_Store
+.env*
+!.env.example

@@ -1,0 +1,14 @@
+name: CI & Deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    uses: bebou-app/.github/.github/workflows/deploy-worker.yml@main
+    with:
+      rust: true
+    secrets: inherit
